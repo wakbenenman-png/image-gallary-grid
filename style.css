@@ -6,6 +6,11 @@ body{
     background-color: #2a1c3d;
     color: #c0c9db;
 }
+h2{
+    color: aqua;
+    text-align: center;
+    font-size: 30px;
+}
 .box1, .box2, .box3, .box4, .box5, .box6, .box7, .box8, .box9, .box10{
     border: #4865e7 solid 5px;
     border-radius: 10px;
